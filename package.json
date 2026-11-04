@@ -49,6 +49,6 @@
     "registry": "https://registry.npmjs.org"
   },
   "dependencies": {
-    "query-string": "^7.0.0"
+    "query-string": "^10.0.0"
   }
 }
